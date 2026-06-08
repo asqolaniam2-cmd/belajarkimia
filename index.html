@@ -70,93 +70,10 @@
         .tab-content {
             display: none;
             padding: 30px 20px;
-            animation: fadeEffect 0.5s;
+            animation: fadeEffect 0.4s;
         }
         @keyframes fadeEffect {
-            from {opacity: 0;}
-            to {opacity: 1;}
+            from {opacity: 0; transform: translateY(5px);}
+            to {opacity: 1; transform: translateY(0);}
         }
-        h2 {
-            color: #2980b9;
-            margin-top: 0;
-            border-bottom: 2px solid #ecf0f1;
-            padding-bottom: 10px;
-        }
-        .highlight {
-            background-color: #e8f4f8;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-weight: bold;
-            color: #2980b9;
-        }
-        .equation {
-            background-color: #f8f9fa;
-            padding: 15px;
-            border-radius: 5px;
-            text-align: center;
-            font-weight: bold;
-            font-size: 1.2em;
-            letter-spacing: 1px;
-            margin: 20px 0;
-            border-left: 4px solid #2ecc71;
-        }
-        ul, ol {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 12px;
-        }
-    </style>
-</head>
-<body>
-
-<div class="container">
-    <header>
-        <h1>Bedah Tuntas Kimia: Redoks</h1>
-        <p>Panduan Lengkap Memahami Skor Individu vs Skor Tim</p>
-    </header>
-
-    <div class="intro-box">
-        <strong>Aturan Emas:</strong> Sebelum mulai, ingat satu aturan emas ini: Dalam materi Redoks, Bilangan Oksidasi (Biloks) yang selalu kita cari dan tentukan adalah <strong>Skor Individu (nilai per 1 atom)</strong>. Sementara itu, angka total hasil perkalian dari jumlah atomnya kita anggap sebagai <strong>Skor Tim (Total Muatan)</strong>.
-    </div>
-
-    <div class="tab-menu">
-        <button class="tab-btn active" onclick="openTab(event, 'no4')">Nomor 4</button>
-        <button class="tab-btn" onclick="openTab(event, 'no5')">Nomor 5</button>
-        <button class="tab-btn" onclick="openTab(event, 'no6')">Nomor 6</button>
-        <button class="tab-btn" onclick="openTab(event, 'no7')">Nomor 7</button>
-        <button class="tab-btn" onclick="openTab(event, 'no8')">Nomor 8</button>
-    </div>
-
-    <div id="no4" class="tab-content" style="display: block;">
-        <h2>Nomor 4: Mencari Reaksi Redoks</h2>
-        <p><strong>Konsep dasarnya:</strong> Reaksi redoks terjadi jika ada unsur yang Biloks-nya (Skor Individunya) berubah dari sebelum reaksi (kiri) ke sesudah reaksi (kanan). Kalau tidak ada yang berubah, berarti bukan redoks.</p>
-        <p>Jawaban yang benar adalah E.</p>
-        <div class="equation">MnO<sub>2(s)</sub> + HCl<sub>(aq)</sub> &rarr; MnCl<sub>2(aq)</sub> + 2H<sub>2</sub>O<sub>(l)</sub> + Cl<sub>2(g)</sub></div>
-        <ul>
-            <li><strong>Lihat perubahan unsur Mn:</strong>
-                <ul>
-                    <li>Di kiri (MnO<sub>2</sub>): Skor individu Oksi (O) selalu <strong>-2</strong>. Karena ada 2 atom, Skor Tim O = <strong>-4</strong>. Biar netral (total 0), Mn harus bernilai <span class="highlight">+4</span>.</li>
-                    <li>Di kanan (MnCl<sub>2</sub>): Aturan paten golongan VIIA (F, Cl, Br, I) jika berikatan dengan logam murni adalah <strong>-1</strong>. Jadi, Skor individu Cl = <strong>-1</strong>. Karena ada 2 atom Cl, Skor Tim Cl = <strong>-2</strong>. Biar netral, Mn harus bernilai <span class="highlight">+2</span>.</li>
-                    <li><em>Peristiwa:</em> Poin Mn turun dari +4 ke +2, disebut <strong>Reduksi</strong> (penurunan).</li>
-                </ul>
-            </li>
-            <li><strong>Lihat perubahan unsur Cl:</strong>
-                <ul>
-                    <li>Di kiri (HCl): Skor individu H selalu <strong>+1</strong>, maka biar netral Skor individu Cl pasti <span class="highlight">-1</span>.</li>
-                    <li>Di kanan (Cl<sub>2</sub>): Dia berdiri sendiri sebagai unsur bebas, hukumnya wajib bernilai <span class="highlight">0</span>.</li>
-                    <li><em>Peristiwa:</em> Poin Cl naik dari -1 ke 0, disebut <strong>Oksidasi</strong> (kenaikan).</li>
-                </ul>
-            </li>
-        </ul>
-        <p>Karena ada unsur yang naik (Cl) dan turun (Mn) secara bersamaan, reaksi ini sah disebut reaksi redoks.</p>
-    </div>
-
-    <div id="no5" class="tab-content">
-        <h2>Nomor 5: Mencari Oksidator</h2>
-        <p>Pertanyaannya mencari agen oksidator pada reaksi:</p>
-        <div class="equation">2HBr + H<sub>2</sub>SO<sub>4</sub> &rarr; Br<sub>2</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O</div>
-        <p><strong>Konsep dasarnya:</strong> Oksidator itu "agen penyalur" yang membuat unsur lain bisa teroksidasi. Tapi sebagai bayarannya, si agen ini sendiri harus rela mengalami reduksi (Skor individunya harus turun).</p>
-        <ul>
-            <li><strong>Bedah H<sub>2</sub>SO<sub>4</sub> (kiri):</strong> Skor individu O = <strong>-2</strong> (Skor Tim = <strong>-8</strong>). Skor individu H = <strong>+1</strong> (Skor Tim = <strong>+2</strong>). Biar total senyawa ini netral (0), unsur S di tengah harus menyumbang <span class="highlight">+6</span>.</li>
-            <li><strong>Bedah SO<sub>2</sub> (kanan):</strong> Skor individu O = <strong>-2</strong>
+        h
